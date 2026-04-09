@@ -1,0 +1,30 @@
+[
+  {
+    "id": "spain-14-romantic",
+    "prompt": "Plan a 14-day romantic trip to Spain in September focusing on food and art. Include Barcelona and Madrid.",
+    "expect": {
+      "min_days": 10,
+      "max_days": 14,
+      "themes": ["food", "art"],
+      "regions": ["Spain"]
+    }
+  },
+  {
+    "id": "spain-week-culture",
+    "prompt": "7 days in Andalusia: Seville and Granada, slow pace, tapas and museums.",
+    "expect": {
+      "min_days": 5,
+      "max_days": 7,
+      "themes": ["food", "art"]
+    }
+  },
+  {
+    "id": "madrid-only",
+    "prompt": "3 days in Madrid, budget mid-range, emphasis on art museums.",
+    "expect": {
+      "min_days": 3,
+      "max_days": 3,
+      "themes": ["art"]
+    }
+  }
+]

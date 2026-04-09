@@ -1,0 +1,30 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Backend
+backend/.cache/
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+
+# Build / IDE
+*.egg-info/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "romantic-madrid-barcelona-10d",
+    "prompt": "Plan a fun and romantic 10-day getaway to Spain for a couple this September. Split time between Madrid and Barcelona. We love food and cooking — include authentic local markets and a fun tapas cooking class. We are huge sports fans — include a visit to a famous soccer or basketball stadium. Relaxed but exciting pace.",
+    "notes": "Multi-city, food, sports; good end-to-end RAG + tools test"
+  },
+  {
+    "id": "andalusia-slow-14d",
+    "prompt": "14 days in southern Spain: Seville, Granada, Córdoba. Slow pace, Moorish architecture, flamenco, and tapas bars. Include one day trip suggestion.",
+    "notes": "Thematic depth, multiple cities"
+  },
+  {
+    "id": "budget-madrid-5d",
+    "prompt": "5 days in Madrid on a tight budget. Free museums, parks, cheap eats, public transit only.",
+    "notes": "Constraint-heavy"
+  },
+  {
+    "id": "art-heavy-barcelona",
+    "prompt": "6 days in Barcelona focused on art: Picasso, Miró, MACBA, Gothic Quarter, and one beach half-day.",
+    "notes": "Museum clustering"
+  },
+  {
+    "id": "honeymoon-seville-granada",
+    "prompt": "8-day honeymoon: Seville then Granada. Romantic dinners, hammam spa, Alhambra, avoid rushed mornings.",
+    "notes": "Pace + romance"
+  },
+  {
+    "id": "family-kids-madrid",
+    "prompt": "4 days in Madrid with two kids ages 8 and 11. Parks, interactive museums, easy walks, kid-friendly food.",
+    "notes": "Audience variant"
+  },
+  {
+    "id": "solo-backpack-valencia-bilbao",
+    "prompt": "10 days solo: Valencia 4 days, Bilbao 3 days, travel days in between. Street food, contemporary art, coastal walks.",
+    "notes": "Unusual city pair"
+  },
+  {
+    "id": "vegetarian-food-tour",
+    "prompt": "7 days Barcelona and Madrid — vegetarian only. Markets, plant-based tapas, cooking class if possible.",
+    "notes": "Dietary constraint (also set user preferences in UI when testing)"
+  },
+  {
+    "id": "sports-weekend-madrid",
+    "prompt": "Long weekend in Madrid: Bernabéu or Metropolitano stadium tour, basketball if in season, tapas after games.",
+    "notes": "Sports-focused"
+  },
+  {
+    "id": "rainy-season-backup",
+    "prompt": "5 days in Barcelona in November — mix indoor museums and covered markets if weather is bad.",
+    "notes": "Weather-aware phrasing"
+  },
+  {
+    "id": "first-timers-spain-highlights",
+    "prompt": "First time in Spain — 12 days: Madrid, Toledo day trip, Barcelona. Classic highlights, moderate pace, mix of guided-style suggestions.",
+    "notes": "Broad discovery"
+  },
+  {
+    "id": "minimal-prompt",
+    "prompt": "Spain. 5 days. Food.",
+    "notes": "Stress-test extraction with sparse input"
+  }
+]

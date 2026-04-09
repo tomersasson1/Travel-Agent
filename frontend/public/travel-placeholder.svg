@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Travel">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="55%" style="stop-color:#134e4a"/>
+      <stop offset="100%" style="stop-color:#042f2e"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5eead4;stop-opacity:0.35"/>
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="620" cy="140" r="120" fill="url(#sun)"/>
+  <path d="M0 420 Q200 360 400 400 T800 380 L800 600 L0 600 Z" fill="#0f172a" opacity="0.85"/>
+  <path d="M0 460 Q300 420 500 450 T800 430 L800 600 L0 600 Z" fill="#134e4a" opacity="0.6"/>
+  <g fill="none" stroke="#2dd4bf" stroke-width="2" opacity="0.4">
+    <path d="M120 280 L200 220 L280 280"/>
+    <path d="M520 300 L600 240 L680 300"/>
+  </g>
+  <text x="400" y="520" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="22" font-weight="500">Discover your next stop</text>
+</svg>
